@@ -1,0 +1,5 @@
+{
+  "name": "SHS ERP Portal",
+  "description": "A comprehensive, production-grade University Management System for SHS featuring RBAC, academic workflows, financial modules, and AI-powered analytics.",
+  "requestFramePermissions": []
+}
